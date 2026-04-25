@@ -1,6 +1,6 @@
 # Hushlo — Support
 
-A meditation timer and journal that does not nag you.
+A meditation timer and journal that doesn't nag you.
 
 ## How to get help
 

@@ -5,7 +5,7 @@ title: Hushlo
 
 # Hushlo
 
-A meditation timer and journal that does not nag you.
+A meditation timer and journal that doesn't nag you.
 
 - [Privacy Policy](privacy/)
 - [Support](support/)

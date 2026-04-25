@@ -2,7 +2,7 @@
 
 _Last updated: 25 April 2026_
 
-Hushlo is a meditation timer and journal. It is built to be quiet — that includes how it handles your data.
+Hushlo is a meditation timer and journal. It's built to be quiet — and that includes how it handles your data.
 
 ## What Hushlo collects
 
